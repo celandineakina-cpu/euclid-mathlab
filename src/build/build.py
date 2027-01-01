@@ -33,7 +33,6 @@ ENGINE_FILES = [
     "src/engine/scenes_anim.js",
     "src/engine/gpu_pde.js",
     "src/gpu/gpu_scenes.js",
-    "src/ui/labx_v3.js",
 ]
 
 
@@ -111,6 +110,8 @@ def build(desktop_path=None):
                      + read(ef).strip() + '\n</script>')
     parts.append('\n<script id="labv3-courses">window.LABV3_COURSES='
                  + json.dumps(courses, ensure_ascii=False, separators=(",", ":")) + ';</script>')
+    # UI glue must load AFTER the course data script is defined
+    parts.append('\n<script id="v3-labx_v3-js">\n' + read("src/ui/labx_v3.js").strip() + '\n</script>')
 
     if html.count("</body>") != 1:
         raise SystemExit("body close count != 1")
