@@ -4,6 +4,11 @@
 
 ## 1. 原创代码 —— MIT
 
+> Scope note: the root `LICENSE` (MIT) covers the original source code in this repository
+> (`src/engine`, `src/gpu`, `src/ui`, `src/build`, `src/pipeline`, `scripts`, `docs`).
+> It does not re-license third-party software or educational content (sections 2–4 below).
+
+
 `src/engine/`、`src/gpu/`、`src/ui/`、`src/v2/`、`src/build/`、`src/pipeline/`、`scripts/`、
 `docs/` 中的原创代码以 [MIT](LICENSE) 许可发布。
 
