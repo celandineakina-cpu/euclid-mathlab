@@ -1,0 +1,627 @@
+{
+  "id": "probability",
+  "title": "概率论与数理统计",
+  "meta": {
+    "version": "3.0.0",
+    "generatedAt": "2026-12-31T07:20:41.910Z",
+    "attributionPage": "设置 → 关于",
+    "nonCommercial": true,
+    "credits": [
+      {
+        "source": "OpenStax Calculus Volume 1",
+        "url": "https://openstax.org/details/books/calculus-volume-1",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Strang, G. & Herman, E. \"Calculus Volume 1\", OpenStax, Rice University. Access for free at openstax.org. (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "OpenStax Calculus Volume 2",
+        "url": "https://openstax.org/details/books/calculus-volume-2",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Strang, G. & Herman, E. \"Calculus Volume 2\", OpenStax, Rice University. Access for free at openstax.org. (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "OpenStax Calculus Volume 3",
+        "url": "https://openstax.org/details/books/calculus-volume-3",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Strang, G. & Herman, E. \"Calculus Volume 3\", OpenStax, Rice University. Access for free at openstax.org. (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "高等数学（一）_同济大学_中国大学MOOC(慕课)",
+        "url": "https://www.icourse163.org/course/TONGJI-53004",
+        "license": "COURSE_OUTLINE_STRUCTURE_ONLY",
+        "attribution": "同济大学《高等数学》课程团队，中国大学MOOC 公开课程介绍与大纲（仅结构引用）",
+        "type": "outline",
+        "nonCommercial": true
+      },
+      {
+        "source": "高等数学（三）_同济大学_中国大学MOOC(慕课)",
+        "url": "https://www.icourse163.org/learn/TONGJI-284001",
+        "license": "COURSE_OUTLINE_STRUCTURE_ONLY",
+        "attribution": "同济大学《高等数学（三）》课程团队，中国大学MOOC 公开课程介绍（仅结构引用）",
+        "type": "outline",
+        "nonCommercial": true
+      },
+      {
+        "source": "1: Functions and Graphs - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/01%3A_Functions_and_Graphs",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "2: Limits - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/02%3A_Limits",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "3: Derivatives - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/03%3A_Derivatives",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "4: Applications of Derivatives - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/04%3A_Applications_of_Derivatives",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "5: Integration - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/05%3A_Integration",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "6: Applications of Integration - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/06%3A_Applications_of_Integration",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "7: Techniques of Integration - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/07%3A_Techniques_of_Integration",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "8: Introduction to Differential Equations - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/08%3A_Introduction_to_Differential_Equations",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "9: Sequences and Series - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/09%3A_Sequences_and_Series",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "10: Power Series - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/10%3A_Power_Series",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "11: Parametric Equations and Polar Coordinates - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/11%3A_Parametric_Equations_and_Polar_Coordinates",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "12: Vectors in Space - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/12%3A_Vectors_in_Space",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "13: Vector-Valued Functions - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/13%3A_Vector-Valued_Functions",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Gilbert Strang & Edwin “Jed” Herman. source: https://openstax.org/details/books/calculus-volume-1. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Front Matter - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/00%3A_Front_Matter",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "1: Systems of Equations - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/01%3A_Systems_of_Equations",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "2: Matrices - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/02%3A_Matrices",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "3: Determinants - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/03%3A_Determinants",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "4: Rⁿ - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/04%3A_R",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "5: Linear Transformations - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/05%3A_Linear_Transformations",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "6: Complex Numbers - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/06%3A_Complex_Numbers",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "7: Spectral Theory - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)/07%3A_Spectral_Theory",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://lyryx.com/first-course-linear-algebra. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Front Matter - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/A_First_Course_in_Differential_Equations_for_Scientists_and_Engineers_(Herman)/00%3A_Front_Matter",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: http://people.uncw.edu/hermanr/mat361/ODEBook/index.htm. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "1: First Order ODEs - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/A_First_Course_in_Differential_Equations_for_Scientists_and_Engineers_(Herman)/01%3A_First_Order_ODEs",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: http://people.uncw.edu/hermanr/mat361/ODEBook/index.htm. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "2: Second Order ODEs - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/A_First_Course_in_Differential_Equations_for_Scientists_and_Engineers_(Herman)/02%3A_Second_Order_ODEs",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: http://people.uncw.edu/hermanr/mat361/ODEBook/index.htm. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "4: Series Solutions - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/A_First_Course_in_Differential_Equations_for_Scientists_and_Engineers_(Herman)/04%3A_Series_Solutions",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: http://people.uncw.edu/hermanr/mat361/ODEBook/index.htm. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "5: Laplace Transforms - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/A_First_Course_in_Differential_Equations_for_Scientists_and_Engineers_(Herman)/05%3A_Laplace_Transforms",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: http://people.uncw.edu/hermanr/mat361/ODEBook/index.htm. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Front Matter - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/Introduction_to_Partial_Differential_Equations_(Herman)/00%3A_Front_Matter",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://people.uncw.edu/hermanr/pde1/PDEbook. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "1: First Order Partial Differential Equations - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/Introduction_to_Partial_Differential_Equations_(Herman)/01%3A_First_Order_Partial_Differential_Equations",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://people.uncw.edu/hermanr/pde1/PDEbook. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "2: Second Order Partial Differential Equations - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/Introduction_to_Partial_Differential_Equations_(Herman)/02%3A_Second_Order_Partial_Differential_Equations",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://people.uncw.edu/hermanr/pde1/PDEbook. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "3: Trigonometric Fourier Series - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/Introduction_to_Partial_Differential_Equations_(Herman)/03%3A_Trigonometric_Fourier_Series",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://people.uncw.edu/hermanr/pde1/PDEbook. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "4: Sturm-Liouville Boundary Value Problems - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/Introduction_to_Partial_Differential_Equations_(Herman)/04%3A_Sturm-Liouville_Boundary_Value_Problems",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://people.uncw.edu/hermanr/pde1/PDEbook. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "5: Non-sinusoidal Harmonics and Special Functions - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Differential_Equations/Introduction_to_Partial_Differential_Equations_(Herman)/05%3A_Non-sinusoidal_Harmonics_and_Special_Functions",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://people.uncw.edu/hermanr/pde1/PDEbook. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Front Matter - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/00%3A_Front_Matter",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://www.deanza.edu/faculty/bloomroberta/math11/afm3files.html.html. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "1: Linear Equations - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/01%3A_Linear_Equations",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://www.deanza.edu/faculty/bloomroberta/math11/afm3files.html.html. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "2: Matrices - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/02%3A_Matrices",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://www.deanza.edu/faculty/bloomroberta/math11/afm3files.html.html. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "3: Linear Programming - A Geometric Approach - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/03%3A_Linear_Programming_-_A_Geometric_Approach",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://www.deanza.edu/faculty/bloomroberta/math11/afm3files.html.html. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "4: Linear Programming - The Simplex Method - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/04%3A_Linear_Programming_The_Simplex_Method",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://www.deanza.edu/faculty/bloomroberta/math11/afm3files.html.html. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "5: Exponential and Logarithmic Functions - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/05%3A_Exponential_and_Logarithmic_Functions",
+        "license": "CC BY 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://www.deanza.edu/faculty/bloomroberta/math11/afm3files.html.html. CC BY 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Front Matter - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/00%3A_Front_Matter",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://discretemath.org/ads/ads.html. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "1: Set Theory - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/01%3A_Set_Theory",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://discretemath.org/ads/ads.html. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "2: Combinatorics - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/02%3A_Combinatorics",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://discretemath.org/ads/ads.html. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "3: Logic - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/03%3A_Logic",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://discretemath.org/ads/ads.html. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "4: More on Sets - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/04%3A_More_on_Sets",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://discretemath.org/ads/ads.html. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "5: Introduction to Matrix Algebra - Mathematics LibreTexts",
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Applied_Discrete_Structures_(Doerr_and_Levasseur)/05%3A_Introduction_to_Matrix_Algebra",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "Mathematics LibreTexts contributors. source: https://discretemath.org/ads/ads.html. CC BY-NC-SA 4.0 (per-page license tags)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Single Variable Calculus | Mathematics | MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "MIT OpenCourseWare, Single Variable Calculus | Mathematics | MIT OpenCourseWare (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Multivariable Calculus | Mathematics | MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "MIT OpenCourseWare, Multivariable Calculus | Mathematics | MIT OpenCourseWare (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Differential Equations | Mathematics | MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "MIT OpenCourseWare, Differential Equations | Mathematics | MIT OpenCourseWare (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Linear Algebra | Mathematics | MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "MIT OpenCourseWare, Linear Algebra | Mathematics | MIT OpenCourseWare (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "Probabilistic Systems Analysis and Applied Probability | Electrical Engineering and Computer Science | MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+        "license": "CC BY-NC-SA 4.0",
+        "attribution": "MIT OpenCourseWare, Probabilistic Systems Analysis and Applied Probability | Electrical Engineering and Computer Science | MIT OpenCourseWare (CC BY-NC-SA 4.0)",
+        "type": "content",
+        "nonCommercial": true
+      },
+      {
+        "source": "同济高数第八版",
+        "url": "https://www.icourse163.org/course/TONGJI-53004",
+        "license": "COURSE_OUTLINE_STRUCTURE_ONLY",
+        "attribution": "《高等数学》同济大学数学系编，高等教育出版社（仅章节定位符引用，正文不复制）",
+        "type": "locator_only",
+        "nonCommercial": true
+      },
+      {
+        "source": "同济线性代数第六版",
+        "url": "https://www.icourse163.org/course/TONGJI-53004",
+        "license": "COURSE_OUTLINE_STRUCTURE_ONLY",
+        "attribution": "《线性代数》同济大学数学系编，高等教育出版社（仅章节定位符引用，正文不复制）",
+        "type": "locator_only",
+        "nonCommercial": true
+      },
+      {
+        "source": "3Blue1Brown 官方视频链接映射",
+        "url": "https://www.bilibili.com/video/BV1qW411N7FU",
+        "license": "LINK_ONLY",
+        "attribution": "3Blue1Brown 官方渠道链接映射；仅提供官方视频链接，不搬运视频本体",
+        "type": "link",
+        "nonCommercial": true
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "title": "随机事件与概率模型",
+      "outline_source": "概率论 §1.1",
+      "labs": [
+        "monte",
+        "galton"
+      ],
+      "narration": "本节聚焦随机事件、概率模型、古典概型，对应「随机事件与概率模型」的核心要求。在实验里，我们用均匀随机抽样估算面积与积分，观察样本量增大时不确定度的收缩；让参数变化与图形反馈一一对应，把定义中的数量关系转化为可观察、可复核的结论。",
+      "steps": [
+        "从「随机事件与概率模型」的随机事件出发，先明确已知量、约束与待求量",
+        "设定样本数 N，投点并标记落入区域",
+        "读取估计值与置信区间宽度",
+        "成倍增加 N，记录误差下降规律"
+      ],
+      "tasks": [
+        "让圆周率估计误差小于 0.01，记录所需样本量（围绕随机事件）",
+        "解释误差为何按样本量平方根量级下降，再用工作台脚本 `n=10000; x=rand(n,1); mean(x<0.5)` 核对数值"
+      ],
+      "labscript": "n=10000; x=rand(n,1); mean(x<0.5)",
+      "videoLinks": [
+        {
+          "title": "贝叶斯定理，使概率论直觉化",
+          "url": "https://www.bilibili.com/video/BV1R7411a76r",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "离散分布与二项试验",
+      "outline_source": "概率论 §2.1",
+      "labs": [
+        "galton",
+        "buffon"
+      ],
+      "narration": "本节聚焦二项分布、离散分布、期望与方差，对应「离散分布与二项试验」的核心要求。在实验里，我们让小球逐层二选一落下，把单步随机试验累积成二项分布与钟形轮廓；让参数变化与图形反馈一一对应，把定义中的数量关系转化为可观察、可复核的结论。",
+      "steps": [
+        "从「离散分布与二项试验」的二项分布出发，先明确已知量、约束与待求量",
+        "设定层数与左偏概率，观察单球路径",
+        "批量投放小球，记录各槽频数",
+        "调节偏概率，观察分布中心的移动"
+      ],
+      "tasks": [
+        "把偏概率设为 0.3，预测峰值槽位并验证（围绕二项分布）",
+        "增加投放数，比较经验频率与理论概率，再用工作台脚本 `n=12; p=0.5; k=0:n; pdf=binopdf(k,n,p)` 核对数值"
+      ],
+      "labscript": "n=12; p=0.5; k=0:n; pdf=binopdf(k,n,p)",
+      "videoLinks": []
+    },
+    {
+      "index": 3,
+      "title": "几何概率与蒙特卡洛实验",
+      "outline_source": "概率论 §1.6",
+      "labs": [
+        "buffon",
+        "monte"
+      ],
+      "narration": "本节聚焦几何概率、蒙特卡洛抽样、布丰投针，对应「几何概率与蒙特卡洛实验」的核心要求。在实验里，我们随机投针穿越平行线，用相交频率反推圆周率，体会几何概率；让参数变化与图形反馈一一对应，把定义中的数量关系转化为可观察、可复核的结论。",
+      "steps": [
+        "从「几何概率与蒙特卡洛实验」的几何概率出发，先明确已知量、约束与待求量",
+        "设定针长与线间距，投针并标出相交事件",
+        "读取相交频率并计算估计值",
+        "增加投针次数，观察估计波动"
+      ],
+      "tasks": [
+        "用 5000 次投针得到 π 的区间估计（围绕几何概率）",
+        "解释针长大于线间距时公式为何改变，再用工作台脚本 `N=20000; x=rand(N,1); y=rand(N,1); 4*mean(x.^2+y.^2<1)` 核对数值"
+      ],
+      "labscript": "N=20000; x=rand(N,1); y=rand(N,1); 4*mean(x.^2+y.^2<1)",
+      "videoLinks": [
+        {
+          "title": "贝叶斯定理，使概率论直觉化",
+          "url": "https://www.bilibili.com/video/BV1R7411a76r",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "大数定律与中心极限定理",
+      "outline_source": "概率论 §5.1",
+      "labs": [
+        "clt",
+        "galton",
+        "monte"
+      ],
+      "narration": "本节聚焦大数定律、中心极限定理、正态分布，对应「大数定律与中心极限定理」的核心要求。在实验里，我们反复抽取样本求均值，观察无论总体如何分布，样本均值的分布都趋向正态；让参数变化与图形反馈一一对应，把定义中的数量关系转化为可观察、可复核的结论。",
+      "steps": [
+        "从「大数定律与中心极限定理」的大数定律出发，先明确已知量、约束与待求量",
+        "选择偏态总体，设定样本容量 n",
+        "批量抽样并绘制样本均值直方图",
+        "增大 n，对比直方图与正态曲线"
+      ],
+      "tasks": [
+        "把 n 从 5 提到 30，描述分布形态的变化（围绕大数定律）",
+        "记录样本均值标准差与理论值的相对误差，再用工作台脚本 `N=5000; s=sum(rand(1000,N),1)/1000; hist(s,40)` 核对数值"
+      ],
+      "labscript": "N=5000; s=sum(rand(1000,N),1)/1000; hist(s,40)",
+      "videoLinks": []
+    },
+    {
+      "index": 5,
+      "title": "条件概率与贝叶斯更新",
+      "outline_source": "概率论 §1.4",
+      "labs": [
+        "sir",
+        "markov"
+      ],
+      "narration": "本节聚焦条件概率、贝叶斯更新、先验与后验，对应「条件概率与贝叶斯更新」的核心要求。在实验里，我们按易感—感染—康复三类人群的转移率推进，观察传播峰值与阈值；让参数变化与图形反馈一一对应，把定义中的数量关系转化为可观察、可复核的结论。",
+      "steps": [
+        "从「条件概率与贝叶斯更新」的条件概率出发，先明确已知量、约束与待求量",
+        "设定接触率与恢复率，计算基本再生数",
+        "推进时间，观察感染人数峰值",
+        "降低接触率，比较峰值削平效果"
+      ],
+      "tasks": [
+        "让基本再生数从 2.5 降到 1 以下，描述曲线变化（围绕条件概率）",
+        "记录峰值到来时间与参数的关系，再用工作台脚本 `prior=0.2; sens=0.95; fp=0.05; prior*sens/(prior*sens+(1-prior)*fp)` 核对数值"
+      ],
+      "labscript": "prior=0.2; sens=0.95; fp=0.05; prior*sens/(prior*sens+(1-prior)*fp)",
+      "videoLinks": [
+        {
+          "title": "贝叶斯定理，使概率论直觉化",
+          "url": "https://www.bilibili.com/video/BV1R7411a76r",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "随机过程与马尔可夫链",
+      "outline_source": "概率论 §6.1",
+      "labs": [
+        "markov",
+        "sir"
+      ],
+      "narration": "本节聚焦马尔可夫链、转移矩阵、稳态分布，对应「随机过程与马尔可夫链」的核心要求。在实验里，我们按转移矩阵在状态间随机游走，观察长期分布如何收敛到稳态；让参数变化与图形反馈一一对应，把定义中的数量关系转化为可观察、可复核的结论。",
+      "steps": [
+        "从「随机过程与马尔可夫链」的马尔可夫链出发，先明确已知量、约束与待求量",
+        "编辑转移概率矩阵并检验行和为 1",
+        "单步推进，读取状态分布向量",
+        "连续迭代，观察分布收敛"
+      ],
+      "tasks": [
+        "求矩阵的稳态分布并与迭代结果对照（围绕马尔可夫链）",
+        "构造一个周期链，说明它为何不收敛到唯一稳态，再用工作台脚本 `P=[0.8,0.2;0.3,0.7]; v=[1,0]; v*P^10` 核对数值"
+      ],
+      "labscript": "P=[0.8,0.2;0.3,0.7]; v=[1,0]; v*P^10",
+      "videoLinks": [
+        {
+          "title": "贝叶斯定理，使概率论直觉化",
+          "url": "https://www.bilibili.com/video/BV1R7411a76r",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

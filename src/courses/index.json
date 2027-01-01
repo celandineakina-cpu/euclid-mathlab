@@ -1,0 +1,135 @@
+{
+  "version": "3.0.0",
+  "generatedAt": "2026-12-31T07:20:46.659Z",
+  "cloudEnvId": "wbapp_ZrEa2nZjffU9tFLY78jlpM",
+  "endpoint": "https://mathlab-70857.app.workbuddy.host/courses/",
+  "table": "lab_courses",
+  "courseCount": 6,
+  "totalChapters": 35,
+  "totalCredits": 57,
+  "courses": [
+    {
+      "file": "courses/calculus.json",
+      "id": "calculus",
+      "title": "高等数学",
+      "sha256": "d1ac9d57fa15cc4f52e2c2eec587dbec488e14c9e846ea04262bcc9c11f42424",
+      "bytes": 38566,
+      "chapters": 8,
+      "credits": 57,
+      "fusedItems": 64,
+      "labs": [
+        "surface",
+        "datafit",
+        "quadratic",
+        "derivative",
+        "series",
+        "shot",
+        "lagrange",
+        "integral",
+        "revolution",
+        "monte",
+        "fourier",
+        "double",
+        "vector"
+      ]
+    },
+    {
+      "file": "courses/linear_algebra.json",
+      "id": "linear_algebra",
+      "title": "线性代数",
+      "sha256": "1a7209c08ad53bb8e3b4e04a350320c9c55838f5953537d7fc7bd0e3b04cfbeb",
+      "bytes": 35130,
+      "chapters": 6,
+      "credits": 57,
+      "fusedItems": 48,
+      "labs": [
+        "linear",
+        "bridge",
+        "vector",
+        "markov",
+        "mlp",
+        "regression",
+        "datafit",
+        "quadratic",
+        "lagrange"
+      ]
+    },
+    {
+      "file": "courses/numerical_analysis.json",
+      "id": "numerical_analysis",
+      "title": "数值分析",
+      "sha256": "e3af94ac8225f2d926d0f90c58fb070f6e987fd06da803168e29029f5057eb43",
+      "bytes": 33772,
+      "chapters": 5,
+      "credits": 57,
+      "fusedItems": 39,
+      "labs": [
+        "datafit",
+        "linear",
+        "regression",
+        "integral",
+        "monte",
+        "bridge",
+        "ode",
+        "pendulum",
+        "heat"
+      ]
+    },
+    {
+      "file": "courses/ode_pde.json",
+      "id": "ode_pde",
+      "title": "常微分与偏微分方程",
+      "sha256": "c717215d77534f9c1f4fcee0e2368a73b8886336817b57b30c4a7a5f590bb0c9",
+      "bytes": 33328,
+      "chapters": 5,
+      "credits": 57,
+      "fusedItems": 36,
+      "labs": [
+        "ode",
+        "sir",
+        "pendulum",
+        "wave",
+        "lorenz",
+        "heat",
+        "schrodinger"
+      ]
+    },
+    {
+      "file": "courses/optimization.json",
+      "id": "optimization",
+      "title": "最优化方法",
+      "sha256": "558318ddf1eda29cbca7c540356bc18be3f812382f14b6352b3dbc058df0352e",
+      "bytes": 33936,
+      "chapters": 5,
+      "credits": 57,
+      "fusedItems": 40,
+      "labs": [
+        "quadratic",
+        "lagrange",
+        "regression",
+        "datafit",
+        "mlp",
+        "bridge",
+        "shot"
+      ]
+    },
+    {
+      "file": "courses/probability.json",
+      "id": "probability",
+      "title": "概率论与数理统计",
+      "sha256": "ab9aec6043fc00817930d37f5762ade313431bf970c1fa9fccb9b9ffaeb9f699",
+      "bytes": 35071,
+      "chapters": 6,
+      "credits": 57,
+      "fusedItems": 46,
+      "labs": [
+        "monte",
+        "galton",
+        "buffon",
+        "clt",
+        "sir",
+        "markov"
+      ]
+    }
+  ]
+}
