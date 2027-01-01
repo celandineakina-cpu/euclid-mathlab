@@ -1,0 +1,25 @@
+# Auto-detect text files and normalise line endings to LF in the repository
+* text=auto eol=lf
+
+# Explicit language hints for GitHub Linguist
+*.js    text eol=lf linguist-language=JavaScript
+*.mjs   text eol=lf linguist-language=JavaScript
+*.css   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.py    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# Binary assets
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.ico   binary
+*.woff2 binary
+
+# Generated / vendored files hidden from diffs & language stats
+site/index.html           linguist-generated=true
+dist/**                   linguist-generated=true
+base/euclid-lab.base.html linguist-vendored=true
+docs/screenshots/*.png    linguist-documentation=true

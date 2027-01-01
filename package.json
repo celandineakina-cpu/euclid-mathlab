@@ -1,0 +1,32 @@
+{
+  "name": "euclid-mathlab",
+  "version": "3.0.0",
+  "description": "欧氏实验室 · 浏览器内 3D 数学实验室：28 个交互实验 + Manim 风格动画导演 + MATLAB 风格矩阵脚本 + 符号推导 + WebGL2 GPU-PDE + 开放资料融合课程包",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mathematics",
+    "education",
+    "threejs",
+    "webgl2",
+    "manim",
+    "matlab",
+    "symbolic-computation",
+    "pde"
+  ],
+  "scripts": {
+    "test": "node scripts/verify.mjs",
+    "verify": "node scripts/verify.mjs",
+    "build": "python3 src/build/build.py",
+    "build:single": "python3 src/build/build.py --desktop dist/euclid-mathlab.html",
+    "serve": "python3 -m http.server 8080 --directory site",
+    "engines": "node scripts/fetch-engines.mjs",
+    "courses:license": "node src/pipeline/license-check.mjs",
+    "courses:build": "node src/pipeline/fetch.mjs && node src/pipeline/map.mjs && node src/pipeline/fuse.mjs && node src/pipeline/license-check.mjs",
+    "courses:upload": "node src/pipeline/upload.mjs"
+  }
+}
