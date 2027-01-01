@@ -14,7 +14,8 @@
 ## 开发流程
 
 ```bash
-git clone <repo-url> && cd euclid-mathlab
+git clone https://github.com/celandineakina-cpu/euclid-mathlab.git
+cd euclid-mathlab
 node scripts/verify.mjs          # 必须全绿（19 项）
 python3 src/build/build.py       # 确保可构建
 git checkout -b feat/your-feature

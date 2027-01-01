@@ -76,7 +76,8 @@ teaching material. Zero build toolchain, zero runtime dependency, graceful degra
 **方式一：桌面单文件（零依赖）**
 
 ```bash
-git clone <this-repo> && cd euclid-mathlab
+git clone https://github.com/celandineakina-cpu/euclid-mathlab.git
+cd euclid-mathlab
 node scripts/fetch-engines.mjs                 # 可选：拉取懒加载引擎（~13MB，不拉也能跑）
 python3 src/build/build.py --desktop dist/euclid-mathlab.html
 # 双击 dist/euclid-mathlab.html 即可使用
