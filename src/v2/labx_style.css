@@ -1,0 +1,96 @@
+/* ============ LABX 组件样式 ============ */
+.lx-speed{display:flex;flex-wrap:nowrap;align-items:center;gap:3px;margin-left:6px;flex:none}
+.lx-speed button{border:1px solid #2c2c30;background:#141416;color:#fff;border-radius:4px;padding:3px 6px;font-size:10px;opacity:.72;transition:.15s;white-space:nowrap;flex:none}
+.lx-speed button:hover{border-color:#5a5a60;opacity:1}
+.lx-speed button.on{border-color:#fff;opacity:1;color:#fff}
+#lxStepBtn{margin-left:6px;color:#63e6e2;border-color:#2c5a58;letter-spacing:0}
+#lxStepToggle.active{border-color:#63e6e2;background:#12201f}
+#lxStepBar{position:absolute;left:50%;transform:translateX(-50%);bottom:44px;display:none;align-items:center;gap:8px;background:#141416ee;border:1px solid #3a3a3f;border-radius:8px;padding:8px 12px;z-index:9;max-width:min(92%,760px)}
+#lxStepBar.show{display:flex}
+.lx-nav{border:1px solid #2c2c30;background:#101012;color:#fff;border-radius:5px;width:24px;height:24px;line-height:1}
+.lx-chips{display:flex;gap:4px}
+.lx-chip{border:1px solid #2c2c30;background:#101012;color:#fff;border-radius:999px;min-width:22px;height:22px;font-size:11px;padding:0 6px}
+.lx-chip.on{background:#fff;color:#0b0b0d;border-color:#fff;font-weight:600}
+.lx-note{color:#fff;opacity:.75;font-size:11px;line-height:1.5;max-width:380px}
+.lx-close{border:0;background:transparent;color:#fff;opacity:.6;font-size:14px}
+.lx-task-badge{display:inline-block;margin-left:10px;padding:2px 8px;border:1px solid #3a3a3f;border-radius:999px;color:#63e6e2;font-size:10px;letter-spacing:1px;vertical-align:middle}
+.lx-tasks{padding:16px 20px;border-bottom:1px solid #242427}
+.lx-task{display:flex;gap:10px;padding:9px 10px;border:1px solid #26262a;border-radius:6px;background:#101012;margin:8px 0;cursor:pointer;transition:.15s}
+.lx-task:hover{border-color:#3f3f45}
+.lx-task.done{border-color:#2c5a58;background:#0f1b1a}
+.lx-task-mark{color:#63e6e2;font-size:13px;min-width:14px}
+.lx-task.done .lx-task-mark{color:#7be0b6}
+.lx-task-body b{display:block;color:#fff;font-size:11.5px;font-weight:500}
+.lx-task-body small{display:none;color:#fff;opacity:.55;font-size:10.5px;line-height:1.5;margin-top:4px}
+.lx-task.open .lx-task-body small,.lx-task.done .lx-task-body small{display:block}
+#lxCollabChip{display:inline-flex;align-items:center;gap:6px;border:1px solid #2c5a58;background:#0f1b1a;color:#63e6e2;border-radius:999px;padding:5px 12px;font-size:10px;letter-spacing:.5px}
+.lx-dot{width:6px;height:6px;border-radius:50%;background:#63e6e2;animation:lxPulse 1.6s infinite}
+@keyframes lxPulse{0%,100%{opacity:1}50%{opacity:.3}}
+.lx-status{min-height:18px;font-size:12px}
+.lx-ok{color:#7be0b6}.lx-bad{color:#ff8d8d}.lx-muted{color:#9aa0aa}
+.lx-row{display:flex;gap:8px;margin-top:10px}
+.lx-row .primary,.lx-row .secondary{margin-top:0;width:auto;flex:1}
+.lx-progress{height:8px;background:#101012;border:1px solid #26262a;border-radius:999px;overflow:hidden;margin:10px 0}
+.lx-progress>div{height:100%;background:#63e6e2;transition:.3s}
+.lx-stage{margin:14px 0}
+.lx-stage-n{color:#9aa0aa;font-size:10px;letter-spacing:2px;margin-bottom:6px}
+.lx-stop{display:flex;align-items:center;gap:8px;width:100%;text-align:left;border:1px solid #26262a;background:#101012;color:#fff;border-radius:6px;padding:8px 10px;margin:4px 0;font-size:12px}
+.lx-stop.seen{border-color:#2c5a58}
+.lx-stop small{margin-left:auto;color:#9aa0aa}
+.lx-mark{color:#63e6e2;min-width:14px}
+.lx-stop.seen .lx-mark{color:#7be0b6}
+.lx-chips-row{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.lx-chips-row button{border:1px solid #2c2c30;background:#121214;color:#9fd8d6;border-radius:4px;font-size:10px;padding:3px 7px}
+.lx-chips-row button:hover{border-color:#63e6e2;color:#fff}
+.lx-err{border-color:#ff8d8d!important;background:#2a1515!important}
+#lxRecBtn.rec{border-color:#ff8d8d;color:#ff8d8d;animation:lxPulse 1.2s infinite}
+textarea{width:100%;background:#121214;border:1px solid #2c2c30;border-radius:5px;padding:8px 10px;color:#fff;font:12px Consolas,monospace;resize:vertical}
+
+/* ============ 投影模式（浅色高对比） ============ */
+html.lx-projector body{background:#eef0f4;color:#16181d}
+html.lx-projector header{background:#f7f8fa;border-color:#d0d4dc}
+html.lx-projector .brand h1,html.lx-projector .brand small,html.lx-projector .brand .mark{color:#16181d}
+html.lx-projector aside{background:#f7f8fa}
+html.lx-projector .side-head,html.lx-projector .nav-title,html.lx-projector .nav-item,html.lx-projector .nav-item .num,html.lx-projector .nav-item .tag{color:#16181d}
+html.lx-projector .nav-item:hover{background:#e4e7ee}
+html.lx-projector .nav-item.active{background:#dde2ec;box-shadow:inset 2px 0 #16181d}
+html.lx-projector main{background:#eef0f4}
+html.lx-projector .scene-head{background:#f7f8fa;border-color:#d0d4dc}
+html.lx-projector .scene-head h2,html.lx-projector .scene-badge,html.lx-projector .scene-head p,html.lx-projector .crumb,html.lx-projector .crumb b{color:#16181d}
+html.lx-projector .scene-head p{opacity:.7}
+html.lx-projector .icon-btn{background:#fff;border-color:#c6ccd6;color:#16181d}
+html.lx-projector .icon-btn:hover{border-color:#16181d}
+html.lx-projector .icon-btn.active{border-color:#16181d}
+html.lx-projector #panel{background:#f7f8fa;border-color:#d0d4dc}
+html.lx-projector .panel-head h3,html.lx-projector .panel-head p,html.lx-projector .eyebrow{color:#16181d}
+html.lx-projector .control-section,html.lx-projector .field label,html.lx-projector .field output,html.lx-projector .section-label,html.lx-projector .stat span,html.lx-projector .stat b,html.lx-projector .insight,html.lx-projector .insight strong,html.lx-projector .insight .k{color:#16181d}
+html.lx-projector .stat{background:#fff;border-color:#d8dde5}
+html.lx-projector .field input[type=text],html.lx-projector .field select{background:#fff;border-color:#c6ccd6;color:#16181d}
+html.lx-projector .primary{background:#16181d;border-color:#16181d;color:#fff}
+html.lx-projector .secondary{background:#fff;border-color:#c6ccd6;color:#16181d}
+html.lx-projector .formula-zone{background:#e6e9ef;border-color:#d0d4dc}
+html.lx-projector .f-tag,html.lx-projector .f-tex .katex,html.lx-projector .f-tex{color:#16181d}
+html.lx-projector .timeline{background:#f7f8fa;border-color:#d0d4dc}
+html.lx-projector .timeline button,html.lx-projector .timeline span{color:#16181d}
+html.lx-projector .timeline input{accent-color:#16181d}
+html.lx-projector footer{background:#f7f8fa;border-color:#d0d4dc;color:#16181d;opacity:.8}
+html.lx-projector #modal{background:#16181dd9}
+html.lx-projector .modal-card{background:#fff;border-color:#d0d4dc;color:#16181d}
+html.lx-projector .modal-card h2,html.lx-projector .modal-card p,html.lx-projector .modal-card li,html.lx-projector .modal-card b{color:#16181d}
+html.lx-projector #toast{background:#fff;border-color:#c6ccd6;color:#16181d}
+html.lx-projector .lx-speed button,html.lx-projector .lx-nav,html.lx-projector .lx-chip{background:#fff;border-color:#c6ccd6;color:#16181d}
+html.lx-projector .lx-chip.on{background:#16181d;color:#fff;border-color:#16181d}
+html.lx-projector #lxStepBar{background:#ffffffee;border-color:#c6ccd6}
+html.lx-projector .lx-note,html.lx-projector .lx-close{color:#16181d}
+html.lx-projector .lx-task{background:#fff;border-color:#d8dde5}
+html.lx-projector .lx-task-body b,html.lx-projector .lx-task-body small{color:#16181d}
+html.lx-projector .lx-task.done{border-color:#3d8f6b;background:#eef7f1}
+html.lx-projector #lxCollabChip{background:#eef7f1;border-color:#3d8f6b;color:#1d6e4d}
+html.lx-projector .lx-dot{background:#1d6e4d}
+html.lx-projector .lx-task-badge{border-color:#3d8f6b;color:#1d6e4d}
+html.lx-projector .lx-stop,html.lx-projector .lx-progress{background:#fff;border-color:#d8dde5}
+html.lx-projector .lx-stop small,html.lx-projector .lx-stage-n,html.lx-projector .lx-muted{color:#5a6270}
+html.lx-projector .lx-chips-row button{background:#fff;border-color:#c6ccd6;color:#1d6e4d}
+html.lx-projector textarea{background:#fff;border-color:#c6ccd6;color:#16181d}
+html.lx-projector .lx-err{border-color:#d33!important;background:#fdeeee!important}
+html.lx-projector .lx-speed button.on{border-color:#16181d}

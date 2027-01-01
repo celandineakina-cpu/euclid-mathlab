@@ -1,0 +1,75 @@
+/* ============================================================
+   LABV3 · 双引擎 UI（工作台 / 推导 / 导演 / 课程 / 性能 / 关于）
+   ============================================================ */
+#lxV3Btn{border-color:#2c5a58!important;color:#63e6e2!important;letter-spacing:.5px;white-space:nowrap}
+#lxV3Btn::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#63e6e2;margin-right:5px;vertical-align:middle}
+#lxV3Btn.on{background:#12201f!important;border-color:#63e6e2!important;color:#fff!important}
+
+#lxV3{position:fixed;right:0;top:52px;bottom:0;width:min(560px,94vw);z-index:60;
+  background:rgba(14,14,17,.97);border-left:1px solid #2c2c32;color:#fff;
+  display:none;flex-direction:column;box-shadow:-18px 0 50px rgba(0,0,0,.55);backdrop-filter:blur(8px)}
+#lxV3.open{display:flex}
+#lxV3 .v3-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #26262a;flex:none}
+#lxV3 .v3-head b{font-size:12px;letter-spacing:1.5px;color:#63e6e2}
+#lxV3 .v3-head small{font-size:10px;color:#9aa0aa;margin-left:auto}
+#lxV3 .v3-tabs{display:flex;gap:2px;padding:6px 10px;border-bottom:1px solid #26262a;flex:none;overflow-x:auto}
+#lxV3 .v3-tabs button{border:1px solid transparent;background:transparent;color:#9aa0aa;border-radius:5px;padding:5px 10px;font-size:11px;cursor:pointer;white-space:nowrap}
+#lxV3 .v3-tabs button:hover{color:#fff;background:#19191d}
+#lxV3 .v3-tabs button.on{color:#fff;background:#162625;border-color:#2c5a58}
+#lxV3 .v3-body{flex:1;overflow:auto;padding:14px 16px 26px}
+#lxV3 .v3-pane{display:none}
+#lxV3 .v3-pane.on{display:block}
+#lxV3 h3{font-size:12px;color:#fff;margin:0 0 8px;font-weight:600;letter-spacing:.4px}
+#lxV3 p.hint{font-size:11px;color:#9aa0aa;line-height:1.6;margin:0 0 10px}
+#lxV3 .v3-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0}
+#lxV3 button.v3-b{border:1px solid #323238;background:#19191d;color:#e8e8ec;border-radius:5px;padding:5px 10px;font-size:11px;cursor:pointer;transition:.15s}
+#lxV3 button.v3-b:hover{border-color:#63e6e2;color:#fff}
+#lxV3 button.v3-b.pri{background:#12201f;border-color:#2c5a58;color:#63e6e2}
+#lxV3 button.v3-b.on{background:#63e6e2;border-color:#63e6e2;color:#0b0b0d;font-weight:600}
+#lxV3 button.v3-b:disabled{opacity:.4;cursor:not-allowed}
+#lxV3 textarea.v3-code{width:100%;height:132px;background:#0d0d10;border:1px solid #303036;border-radius:6px;
+  color:#d8f5f3;padding:10px 12px;font:12px/1.5 Consolas,"Courier New",monospace;resize:vertical;outline:0}
+#lxV3 textarea.v3-code:focus{border-color:#63e6e2}
+#lxV3 input.v3-in{width:100%;background:#0d0d10;border:1px solid #303036;border-radius:6px;color:#fff;padding:8px 10px;font:13px Consolas,monospace;outline:0}
+#lxV3 input.v3-in:focus{border-color:#63e6e2}
+#lxV3 pre.v3-out{background:#0b0b0d;border:1px solid #26262a;border-radius:6px;padding:10px 12px;
+  font:11.5px/1.55 Consolas,monospace;color:#c9d6e5;white-space:pre-wrap;max-height:240px;overflow:auto;margin:8px 0}
+#lxV3 pre.v3-out.err{color:#ff9a9a;border-color:#5a2828}
+#lxV3 .v3-steps{border-left:2px solid #2c5a58;padding-left:12px;margin:10px 0}
+#lxV3 .v3-step{margin:8px 0;font-size:11.5px;line-height:1.6}
+#lxV3 .v3-step b{color:#63e6e2;font-size:10px;letter-spacing:.6px;display:block;margin-bottom:2px}
+#lxV3 .v3-step .katex{font-size:1.05em;color:#f5c97b}
+#lxV3 .v3-card{border:1px solid #2a2a30;background:#121216;border-radius:7px;padding:10px 12px;margin:8px 0}
+#lxV3 .v3-card:hover{border-color:#3f6e6b}
+#lxV3 .v3-card b{font-size:12px;color:#fff;display:block;margin-bottom:4px}
+#lxV3 .v3-card small{font-size:10.5px;color:#9aa0aa;line-height:1.5;display:block}
+#lxV3 .v3-badge{display:inline-block;border:1px solid #2c5a58;color:#63e6e2;border-radius:999px;padding:1px 7px;font-size:9.5px;margin-left:6px}
+#lxV3 .v3-badge.gold{border-color:#6a5b32;color:#f5c97b}
+#lxV3 .v3-canvas{border:1px solid #26262a;border-radius:5px;background:#0b0b0d;width:100%;height:120px;display:block;margin-top:8px}
+#lxV3 .v3-meter{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+#lxV3 .v3-meter div{border:1px solid #26262a;background:#101014;border-radius:6px;padding:8px;text-align:center}
+#lxV3 .v3-meter b{display:block;font:600 17px Consolas,monospace;color:#63e6e2}
+#lxV3 .v3-meter span{font-size:9.5px;color:#9aa0aa;letter-spacing:.5px}
+#lxV3 .v3-prog{height:5px;background:#1c1c20;border-radius:99px;overflow:hidden;margin-top:6px}
+#lxV3 .v3-prog>i{display:block;height:100%;background:#63e6e2;width:0;transition:.1s}
+#lxV3 a{color:#63e6e2;text-decoration:none}
+#lxV3 a:hover{text-decoration:underline}
+#lxV3 .v3-credit{font-size:10px;color:#8d95a1;line-height:1.65;padding:6px 0;border-bottom:1px solid #222226}
+#lxV3 .v3-legend{font-size:10px;color:#8d95a1;line-height:1.6;margin-top:8px}
+
+#lxV3Caption{position:fixed;left:50%;transform:translateX(-50%);bottom:58px;z-index:55;
+  max-width:min(760px,88vw);background:rgba(12,12,15,.92);border:1px solid #2c5a58;border-radius:8px;
+  padding:10px 18px;color:#eafafa;font-size:12.5px;line-height:1.5;text-align:center;
+  display:none;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+#lxV3Caption.show{display:block}
+#lxV3Caption .katex{color:#f5c97b}
+
+html.lx-projector #lxV3{background:rgba(248,249,251,.98);border-color:#c9cfd8;color:#16181d}
+html.lx-projector #lxV3 .v3-head b,html.lx-projector #lxV3 .v3-step b,
+html.lx-projector #lxV3 .v3-meter b,html.lx-projector #lxV3 h3{color:#0f6f6b}
+html.lx-projector #lxV3 .v3-body,html.lx-projector #lxV3 small,
+html.lx-projector #lxV3 p.hint,html.lx-projector #lxV3 .v3-card small{color:#2d323b}
+html.lx-projector #lxV3 .v3-card,html.lx-projector #lxV3 textarea.v3-code,
+html.lx-projector #lxV3 input.v3-in,html.lx-projector #lxV3 pre.v3-out{background:#fff;border-color:#d0d4dc;color:#16181d}
+html.lx-projector #lxV3 button.v3-b{background:#eef0f4;border-color:#c9cfd8;color:#16181d}
+html.lx-projector #lxV3Caption{background:rgba(248,249,251,.95);border-color:#0f6f6b;color:#16181d}
