@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Euclid Math Lab in teaching or research, please cite it as below."
+title: "欧氏实验室 · Euclid Math Lab"
+abstract: >-
+  A browser-native 3D mathematics laboratory combining 28 interactive experiments,
+  a Manim-style animation director, a MATLAB-subset matrix workbench, step-by-step
+  symbolic derivation, WebGL2 GPU PDE solvers, and six course packages fused from
+  openly licensed teaching material.
+type: software
+license: MIT
+version: 3.0.0
+date-released: "2026-12-31"
+authors:
+  - name: "Euclid Math Lab Contributors"
+keywords:
+  - mathematics education
+  - interactive visualization
+  - three.js
+  - webgl2
+  - manim
+  - matlab
+  - symbolic computation
+  - partial differential equations
