@@ -1,0 +1,67 @@
+name: 🐛 Bug Report
+description: 报告一个缺陷或异常行为
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量提供可复现信息。涉及安全问题请勿在此公开，见 [SECURITY.md](../blob/main/SECURITY.md)。
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 使用方式（桌面单文件 / 在线站点 / 本地构建）与版本号
+      placeholder: "v3.0.0 · 桌面单文件 · Chrome 131 / Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: 相关实验或面板
+      description: 实验 ID（如 `heat`、`derivative`）或引擎面板标签（工作台 / 推导 / 导演 / 课程 / 性能）
+      placeholder: "heat / GPU 热传导"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开 …
+        2. 调整参数 …
+        3. 观察 …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为与报错
+      description: 请粘贴控制台报错（F12 → Console）或截图
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: 图形后端（如适用）
+      options:
+        - 不确定
+        - WebGL2 硬件加速
+        - WebGL2 软件渲染（SwiftShader）
+        - CPU 降级
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过已有 Issue，未发现重复
+          required: true
+        - label: 我已在最新版本上复现
+          required: true

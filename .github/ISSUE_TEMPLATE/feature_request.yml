@@ -1,0 +1,47 @@
+name: 💡 Feature Request
+description: 提出一个新功能或教学改进建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 教学目标 / 使用场景
+      description: 你希望解决什么教学或学习问题？
+      placeholder: "在课堂上讲解 … 时，目前需要 …"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 可以是功能描述、参考项目、公式或交互草图
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及模块
+      multiple: true
+      options:
+        - 实验场景 (scenes)
+        - 动画导演 (anim)
+        - 计算工作台 (labscript / symbolic / py)
+        - GPU-PDE (gpu)
+        - 课程包 (courses / pipeline)
+        - 教学增强（分步 / 任务 / 路线）
+        - 课堂交付（投影 / 导出 / 协作）
+        - 工程 / 文档 / CI
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案或补充说明
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过已有 Issue，未发现重复
+          required: true
+        - label: 如涉及课程内容，我理解必须使用开放许可资料并在 `meta.credits` 完整署名
+          required: true
